@@ -1,0 +1,31 @@
+--- Starting Automated Test ---
+220 Welcome to Secure FTP Server
+
+331 Password required for admin
+
+230 User logged in, proceed.
+
+Testing Upload...
+227 Entering Passive Mode (127,0,0,1,195,120).
+
+150 Ok to send data.
+
+226 Transfer complete.
+
+Testing List...
+150 Here comes the directory listing.
+
+test_upload.txt
+
+226 Directory send OK.
+
+Testing Download...
+150 Opening data connection for file download.
+
+226 Transfer complete.
+
+Downloaded content: This is a test file for FTP.
+Integrity Check Passed.
+250 File deleted successfully.
+
+--- Test Complete ---
